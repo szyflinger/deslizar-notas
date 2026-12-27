@@ -1,0 +1,9 @@
+{
+  "id": "deslizar-notas",
+  "name": "Deslizar entre notas",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.1",
+  "description": "Deslizar a barra de navegação no celular percorre as últimas notas visualizadas, em vez de trocar de aba.",
+  "author": "Alan",
+  "isDesktopOnly": false
+}
